@@ -9,3 +9,5 @@ Open `index.html` in a browser. The site uses plain HTML, CSS and JavaScript wit
 - `assets/site.js`: product filtering.
 - `assets/storefront.jpg`: business storefront photo supplied for the project.
 - `WIREFRAME.md`: desktop and mobile page structure.
+
+Barlow Condensed and Public Sans are self-hosted subsets. Their SIL Open Font License texts are in the assets directory. The design retains the original shop photograph and uses no third-party font requests.
